@@ -503,7 +503,7 @@ function tile(p, style, cls, idx) {
     '<img src="' + thumb(p) + '" alt="" loading="lazy" onerror="thumbFail(this,\'' + p.id + '\')">' +
     (p.client ? '<span class="cat">' + esc(p.client) + '</span>' : '') +
     (p.reel ? '<span class="play"><i></i>' + esc(p.title) + '</span>' : '<span class="du">' + (p.dur ? mmss(p.dur) : '') + '</span>') +
-    '<span class="cap"><span class="tm"><h3 class="d">' + esc(p.title) + '</h3></span>' + (p.client ? '<p>' + esc(p.client) + '</p>' : '') + '</span></button>';
+    '<span class="cap"><span class="tm"><h3 class="d">' + esc(p.title) + '</h3></span>' + ((p.sub || p.client) ? '<p>' + esc(p.sub || p.client) + '</p>' : '') + '</span></button>';
 }
 function cta() { return '<a href="#work" class="cta' + rv(2) + '" data-act="go" data-v="work">' + t('seeAll') + ' <span aria-hidden="true">→</span></a>'; }
 function secHead(n, name, phrase) { return '<div class="shd"><span class="lab' + rv(0) + '"><b>(0' + n + ')</b> ' + name + '</span><h2 class="d' + lo(1) + '">' + phrase + '</h2></div>'; }

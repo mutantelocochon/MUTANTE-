@@ -7,12 +7,13 @@
    El orden de la lista es el orden en la web. Los dos primeros
    proyectos salen destacados en la portada, junto al reel.
    La miniatura y la duración se toman solas de Vimeo.
-   (Opcional) dur: duración en segundos; thumb: ruta de otra imagen.
+   (Opcional) dur: duración en segundos; thumb: ruta de otra imagen;
+   sub: texto chico debajo del título (ej. 'Director / Nombre').
    ============================================================ */
 var REEL = { id: '1254096088', reel: true, client: '', title: 'REEL MUTANTE' };
 var PROJECTS = [
   { id: '1206556108', client: 'MASTER MCCAIN', title: "DIRECTOR'S CUT", dur: 51 },
-  { id: '1119967105', client: 'LULÚ', title: 'DESTÁPATE', dur: 38 },
+  { id: '1254101757', client: '', sub: 'Director / Miguel Catalán', title: 'HOW MONEY TRAVELS - IA' },
   { id: '1206557216', client: 'SOLITAIRE CLASH', title: 'HALLOWEEN', dur: 60 },
   { id: '440510222', client: 'UNDER ARMOUR', title: 'LIFTS YOU UP!', dur: 52 },
   { id: '1118900579', client: 'HAVAL H6', title: 'PERFECTION OF TWO WORLDS', dur: 25 },
