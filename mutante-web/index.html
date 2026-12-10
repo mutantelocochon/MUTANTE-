@@ -125,13 +125,15 @@ html.t-light .idx.onhero { --ix: #fff; text-shadow: 0 0 8px rgba(0,0,0,.45); }
 .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .tile { position: relative; overflow: hidden; background: var(--tile); cursor: pointer; display: block; border: 0; padding: 0; text-align: left; color: var(--hueso); width: 100%; }
 .tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .9s var(--ease); }
-.tile .cat { position: absolute; top: 14px; left: 14px; background: rgba(0, 0, 0, .72); color: var(--hueso); padding: 5px 8px; font-size: 9px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; z-index: 2; max-width: calc(100% - 28px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile .cat { position: absolute; top: 14px; left: 14px; background: rgba(0, 0, 0, .72); color: var(--hueso); padding: 6px 10px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; z-index: 2; max-width: calc(100% - 28px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tile .cap { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; background: rgba(0, 0, 0, .5); opacity: 0; transition: opacity .45s var(--ease); }
 .tile .cap .tm { overflow: hidden; padding-top: .1em; padding-bottom: .06em; }
 .tile .cap h3 { font-size: 24px; display: block; transform: translateY(110%); transition: transform .65s var(--ease); }
 .tile .cap p { margin: 8px 0 0; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #BDBDBD; opacity: 0; transform: translateY(8px); transition: opacity .5s var(--ease) .12s, transform .5s var(--ease) .12s; }
 .tile .du { position: absolute; top: 14px; right: 14px; font-size: 10px; letter-spacing: .14em; color: var(--hueso); opacity: 0; transition: opacity .4s var(--ease); z-index: 2; font-variant-numeric: tabular-nums; }
 .tile:hover img, .tile:focus-visible img { transform: scale(1.045); }
+.tile .cap p.cl { margin-top: 10px; font-size: 15px; color: #E4E4E4; }
+.tile .cap p.sb { margin-top: 6px; }
 .tile:hover .cap, .tile:focus-visible .cap, .tile:hover .du, .tile:focus-visible .du { opacity: 1; }
 .tile:hover .cap h3, .tile:focus-visible .cap h3 { transform: none; }
 .tile:hover .cap p, .tile:focus-visible .cap p { opacity: 1; transform: none; }
@@ -213,8 +215,8 @@ html.t-light .slot img { filter: invert(1); }
 .lt2 { display: flex; gap: 18px; font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 .lt2 button { background: none; border: 0; color: var(--g2); letter-spacing: inherit; text-transform: inherit; cursor: pointer; padding: 6px 0; border-bottom: 1px solid transparent; }
 .lt2 button[aria-pressed="true"] { color: var(--fg); border-color: var(--sec); }
-.mas { column-count: 3; column-gap: 14px; padding: 28px var(--pad) 110px; }
-.mas .tile { break-inside: avoid; margin-bottom: 14px; }
+.mas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding: 28px var(--pad) 110px; }
+.mas .tile { aspect-ratio: 16 / 9; }
 .lst { padding: 8px var(--pad) 110px; }
 .lst .r { display: grid; grid-template-columns: 56px minmax(0, 5fr) minmax(0, 3fr) 70px 120px; column-gap: 20px; align-items: center; padding: 20px; margin: 0 -20px; border: 0; border-bottom: 1px solid var(--g4); cursor: pointer; transition: background .25s var(--ease), color .25s var(--ease); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: transparent; color: inherit; width: calc(100% + 40px); text-align: left; }
 .lst .r .n { color: var(--sec); } .lst .r .t { font-size: 20px; } .lst .r .th { height: 50px; width: 120px; object-fit: cover; display: block; opacity: 0; transition: opacity .3s; }
@@ -308,12 +310,11 @@ html.t-light .slot img { filter: invert(1); }
 #pv.m .f-bot .bt { font-size: 18px; }
 #pv.m .wk-h { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 24px var(--pad); }
 #pv.m .wk-f { top: 56px; }
-#pv.m .mas { column-count: 2; column-gap: 8px; padding: 16px var(--pad) 72px; }
-#pv.m .mas .tile { margin-bottom: 8px; }
+#pv.m .mas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 16px var(--pad) 72px; }
 #pv.m .mas .tile .cap { inset: auto 0 0 0; background: rgba(0,0,0,.62); padding: 8px 10px; }
 #pv.m .mas .tile .cap h3 { font-size: 12px; letter-spacing: .04em; }
 #pv.m .mas .tile .cap p, #pv.m .tile .du { display: none; }
-#pv.m .tile .cat { top: 8px; left: 8px; font-size: 8px; padding: 4px 6px; max-width: calc(100% - 16px); }
+#pv.m .tile .cat { top: 8px; left: 8px; font-size: 9px; padding: 4px 6px; max-width: calc(100% - 16px); }
 #pv.m .lst .r { grid-template-columns: 28px minmax(0, 1fr) auto; padding: 16px 12px; margin: 0 -12px; width: calc(100% + 24px); }
 #pv.m .lst .r > :nth-child(3), #pv.m .lst .r .th { display: none; }
 #pv.m .lst .r .t { font-size: 15px; }
@@ -503,7 +504,7 @@ function tile(p, style, cls, idx) {
     '<img src="' + thumb(p) + '" alt="" loading="lazy" onerror="thumbFail(this,\'' + p.id + '\')">' +
     (p.client ? '<span class="cat">' + esc(p.client) + '</span>' : '') +
     (p.reel ? '<span class="play"><i></i>' + esc(p.title) + '</span>' : '<span class="du">' + (p.dur ? mmss(p.dur) : '') + '</span>') +
-    '<span class="cap"><span class="tm"><h3 class="d">' + esc(p.title) + '</h3></span>' + ((p.sub || p.client) ? '<p>' + esc(p.sub || p.client) + '</p>' : '') + '</span></button>';
+    '<span class="cap"><span class="tm"><h3 class="d">' + esc(p.title) + '</h3></span>' + (p.client ? '<p class="cl">' + esc(p.client) + '</p>' : '') + (p.sub ? '<p class="sb">' + esc(p.sub) + '</p>' : '') + '</span></button>';
 }
 function cta() { return '<a href="#work" class="cta' + rv(2) + '" data-act="go" data-v="work">' + t('seeAll') + ' <span aria-hidden="true">→</span></a>'; }
 function secHead(n, name, phrase) { return '<div class="shd"><span class="lab' + rv(0) + '"><b>(0' + n + ')</b> ' + name + '</span><h2 class="d' + lo(1) + '">' + phrase + '</h2></div>'; }
@@ -575,7 +576,7 @@ function homeView() { return header() + hero() + workHome() + how() + serv() + f
 function workView() {
   var h = header() + '<section class="wk-h"><div><a href="#" class="back' + rv(0) + '" data-act="go" data-v="home"><span aria-hidden="true">←</span> ' + t('back') + '</a><h1 class="d' + lo(1) + '">' + t('work') + '</h1></div><p class="bt' + rv(2) + '">' + t('lede') + '</p></section>';
   h += '<div class="wk-f"><span class="lab">' + PROJECTS.length + ' ' + t('projects') + '</span><div class="lt2"><button type="button" data-act="wl" data-v="mas" aria-pressed="' + (S.lay === 'mas') + '">' + t('mosaic') + '</button><button type="button" data-act="wl" data-v="list" aria-pressed="' + (S.lay === 'list') + '">' + t('list') + '</button></div></div>';
-  if (S.lay === 'mas') h += '<div class="mas">' + PROJECTS.map(function (p, k) { return tile(p, 'aspect-ratio:' + AR[k % AR.length], '', k % 3); }).join('') + '</div>';
+  if (S.lay === 'mas') h += '<div class="mas">' + PROJECTS.map(function (p, k) { return tile(p, '', '', k % 3); }).join('') + '</div>';
   else h += '<div class="lst">' + PROJECTS.map(function (p, k) { return '<button class="r" type="button" data-act="play" data-id="' + p.id + '"><span class="n">' + ('0' + (k + 1)).slice(-2) + '</span><span class="t d">' + esc(p.title) + '</span><span>' + esc(p.client) + '</span><span class="dur">' + (p.dur ? mmss(p.dur) : '') + '</span><img class="th" src="' + thumb(p) + '" alt="" loading="lazy" onerror="thumbFail(this,\'' + p.id + '\')"></button>'; }).join('') + '</div>';
   return h + footer();
 }

@@ -28,5 +28,9 @@ var PROJECTS = [
   { id: '1254094608', client: 'MUTANTE', title: 'REEL EXPERIENCIAS DIGITAL' },
   { id: '518736282', client: 'KIA', sub: 'Director / Miguel Catalán', title: 'ANTES TONY TRUE', dur: 187 },
   { id: '777081107', client: 'DELL', sub: 'Director / Xavier Velasco du Solier', title: 'A CHEMICAL REACTION DOCU', dur: 84 },
-  { id: '717734637', client: '', sub: 'Director / Martín Pimentel', title: 'ENSALADITAS', dur: 52 }
+  { id: '717734637', client: '', sub: 'Director / Martín Pimentel', title: 'ENSALADITAS', dur: 52 },
+  { id: '1118878660', client: 'MUTANTE', title: 'LIQUIDS REEL' },
+  { id: '1119875551', client: 'COZUMEL', sub: 'Director / Xavier Velasco du Solier', title: 'THERE IS A NEW COZUMEL' },
+  { id: '502424840', client: 'EA SPORTS', sub: 'Director / Xavier Velasco du Solier', title: 'TITÁN RAÚL JIMENEZ' },
+  { id: '672536431', client: 'BRUGAL', title: 'MENCHACA' }
 ];
