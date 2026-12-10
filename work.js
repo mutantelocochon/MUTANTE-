@@ -9,7 +9,7 @@
    La miniatura y la duración se toman solas de Vimeo.
    (Opcional) dur: duración en segundos; thumb: ruta de otra imagen.
    ============================================================ */
-var REEL = { id: '195243001', reel: true, client: '', title: 'REEL 2026', dur: 116 };
+var REEL = { id: '1254096088', reel: true, client: '', title: 'REEL MUTANTE' };
 var PROJECTS = [
   { id: '1206556108', client: 'MASTER MCCAIN', title: "DIRECTOR'S CUT", dur: 51 },
   { id: '1119967105', client: 'LULÚ', title: 'DESTÁPATE', dur: 38 },
